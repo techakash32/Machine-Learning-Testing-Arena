@@ -1,0 +1,6 @@
+scikit-learn
+seaborn
+numpy
+pandas
+fastapi
+pydantic
